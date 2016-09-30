@@ -44,7 +44,7 @@ Note that eeg and data shouldn't be added to this file.
 
 That's it, create a new project and you are ready to use the new function!
 
-## Add a preprocessing function
+## Add a processing function
 Every processing function must have at the end of their inputs EEG and data, so when processing runs, after all the custom parameters, the EEG and data will be passed. EEG contains the EEG signals and data contains a los of information. If one function depends on another, you can pass the information through data. Every processing function **must** return EEG and data so it can be chained to the another one. The name should start with w_ so it is easy to identify when the function is ready to chain.
 
 `function [eeg, data] = w_new_processing_function(param_1, param_2, param_3, eeg, data)`
