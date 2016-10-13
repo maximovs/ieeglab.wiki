@@ -38,7 +38,7 @@
 1. Select `Processing->Add epochs filter` and choose the epochs that should be kept. This will remove the other epochs for the functions which are run below at processing's list. Keep in mind that if another filter is needed later, it could be added and functions which where filtered before can be recovered for later.
 
 ## Add a preprocessing function
-Every preprocessing function must have at the end of their inputs EEG and data, so when preprocessing runs, after all the custom parameters, the EEG and data will be passed. EEG contains the EEG signals and data contains a los of information. If one function depends on another, you can pass the information through data. Every preprocessing function **must** return EEG and data so it can be chained to the another one. The name should start with w_ so it is easy to identify when the function is ready to chain.
+Every preprocessing function must have at the end of their inputs EEG and data, so when preprocessing runs, after all the custom parameters, the EEG and data will be passed. EEG contains the EEG signals and data contains a lot of information. If one function depends on another, you can pass the information through data. Every preprocessing function **must** return EEG and data so it can be chained to the another one. The name should start with w_ so it is easy to identify when the function is ready to chain.
 
 `function [eeg, data] = w_new_preprocessing_function(param_1, param_2, param_3, eeg, data)`
 
@@ -53,7 +53,7 @@ Note that eeg and data shouldn't be added to this file.
 That's it, create a new project and you are ready to use the new function!
 
 ## Add an epoching function
-Every epoching function must have at the end of their inputs EEG and data, because when epoching runs EEG and data will be passed. EEG contains the EEG signals and data contains a los of information. The epoching function **must** return EEG and data so it can be chained to the processing functions later on. The name should start with w_ so it is easy to identify when the function is ready to chain.
+Every epoching function must have at the end of their inputs EEG and data, because when epoching runs EEG and data will be passed. EEG contains the EEG signals and data contains a lot of information. The epoching function **must** return EEG and data so it can be chained to the processing functions later on. The name should start with w_ so it is easy to identify when the function is ready to chain.
 
 `function [eeg, data] = w_new_epoching_function(param_1, param_2, param_3, eeg, data)`
 
@@ -68,7 +68,7 @@ Note that eeg and data shouldn't be added to this file.
 That's it, create a new project and you are ready to use the new function!
 
 ## Add a processing function
-Every processing function must have at the end of their inputs EEG and data, so when processing runs, after all the custom parameters, the EEG and data will be passed. EEG contains the EEG signals and data contains a los of information. If one function depends on another, you can pass the information through data. Every processing function **must** return EEG and data so it can be chained to the another one. The name should start with w_ so it is easy to identify when the function is ready to chain.
+Every processing function must have at the end of their inputs EEG and data, so when processing runs, after all the custom parameters, the EEG and data will be passed. EEG contains the EEG signals and data contains a lot of information. If one function depends on another, you can pass the information through data. Every processing function **must** return EEG and data so it can be chained to the another one. The name should start with w_ so it is easy to identify when the function is ready to chain.
 
 `function [eeg, data] = w_new_processing_function(param_1, param_2, param_3, eeg, data)`
 
