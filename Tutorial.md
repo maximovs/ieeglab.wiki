@@ -42,7 +42,7 @@ Every preprocessing function must have at the end of their inputs EEG and data, 
 
 `function [eeg, data] = w_new_preprocessing_function(param_1, param_2, param_3, eeg, data)`
 
-After the function is created, it **must** me saved at /preprocessing
+After the function is created, it **must** be saved at /preprocessing
 
 Finally, it has to be added at /preprocessing/functions.txt as a new line with the following format:
 
@@ -57,7 +57,7 @@ Every epoching function must have at the end of their inputs EEG and data, becau
 
 `function [eeg, data] = w_new_epoching_function(param_1, param_2, param_3, eeg, data)`
 
-After the function is created, it **must** me saved at /epoching
+After the function is created, it **must** be saved at /epoching
 
 Finally, it has to be added at /epoching/functions.txt as a new line with the following format:
 
@@ -72,7 +72,7 @@ Every processing function must have at the end of their inputs EEG and data, so 
 
 `function [eeg, data] = w_new_processing_function(param_1, param_2, param_3, eeg, data)`
 
-After the function is created, it **must** me saved at /processing
+After the function is created, it **must** be saved at /processing
 
 Finally, it has to be added at /processing/functions.txt as a new line with the following format:
 
